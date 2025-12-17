@@ -3,14 +3,14 @@
     "apps": [],
     "details": [
       {
-        "appID": "TEAMID.com.erkancan.Count-the-kicks",
+        "appID": "4ADCF2N75C.com.erkancan.Count-the-kicks",
         "paths": [ "*" ]
       }
     ]
   },
   "appclips": {
     "apps": [
-      "TEAMID.com.erkancan.Count-the-kicks.Clip"
+      "4ADCF2N75C.com.erkancan.Count-the-kicks.Clip"
     ]
   }
 }
