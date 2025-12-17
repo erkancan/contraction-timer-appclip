@@ -4,10 +4,7 @@
     "details": [
       {
         "appID": "TEAMID.com.erkancan.Count-the-kicks",
-        "paths": [
-          "/clip/*",
-          "/join/*"
-        ]
+        "paths": [ "*" ]
       }
     ]
   },
